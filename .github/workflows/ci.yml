@@ -28,7 +28,7 @@ jobs:
   audit:
     # Informational for now. Remove continue-on-error in Week 6 once dependencies are current.
     runs-on: ubuntu-latest
-    continue-on-error: true
+    #continue-on-error: true
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
