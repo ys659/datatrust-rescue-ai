@@ -1,0 +1,11 @@
+{
+  "errors_by_type": {
+    "invalid_zip": 50,
+    "likely_duplicate": 300,
+    "missing_email": 200
+  },
+  "note": "likely_duplicate: row_number is the near-duplicate copy; related_row_number is the original. Row numbers are 1-based data rows (file line = row number + 1).",
+  "seed": 20261130,
+  "total_injected_errors": 550,
+  "total_rows": 5000
+}
