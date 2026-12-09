@@ -1,6 +1,6 @@
 # Runtime dependencies. Versions are pinned; bump them with Dependabot PRs.
 fastapi==0.115.6
-uvicorn==0.34.0
+uvicorn==0.55.0
 jinja2==3.1.5
 sqlalchemy==2.0.36
 psycopg[binary]==3.2.3
